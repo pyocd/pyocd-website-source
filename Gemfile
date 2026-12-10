@@ -13,6 +13,8 @@ source "https://rubygems.org"
 #gem "minimal-mistakes-jekyll"
 gem "jekyll", "~> 4.4.1"
 
+# https://github.com/ruby/bigdecimal
+gem "bigdecimal"
 
 # jekyll-toc
 # https://github.com/toshimaru/jekyll-toc
